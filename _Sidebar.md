@@ -1,2 +1,2 @@
 **Project Information**
-* [home](Home.md)
+* [home](Home)
